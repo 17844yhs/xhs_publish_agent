@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm *)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "WebSearch",
+      "Bash(claude mcp *)",
+      "Bash(code --list-extensions)",
+      "Read(//dev/**)",
+      "Bash(python -c ' *)",
+      "mcp__playwright__browser_navigate",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(uv run *)",
+      "Bash(.venv/Scripts/python -c \"from app.config import JWT_SECRET, JWT_ALGORITHM, DATABASE_URL; print\\('JWT_SECRET:', repr\\(JWT_SECRET\\)\\); print\\('JWT_ALGORITHM:', JWT_ALGORITHM\\); print\\('DB_URL:', DATABASE_URL\\)\")",
+      "Bash(.venv/Scripts/python -c ' *)"
+    ]
+  }
+}
